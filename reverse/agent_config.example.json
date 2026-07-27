@@ -1,0 +1,4 @@
+{
+  "worker": "https://lg-tv-power.YOURSUBDOMAIN.workers.dev",
+  "agent_token": "the-same-long-random-string-you-set-as-the-AGENT_TOKEN-worker-secret"
+}
