@@ -1,0 +1,20 @@
+name = "lg-tv-power"
+main = "src/index.js"
+compatibility_date = "2024-11-01"
+workers_dev = true
+
+[vars]
+OAUTH_CLIENT_ID = "lg-tv-google"
+
+# KV holds the OAuth auth-codes, the command queue, the device list, and last states.
+# Create it with:  npx wrangler kv namespace create TV_KV
+# then paste the printed id below.
+[[kv_namespaces]]
+binding = "TV_KV"
+id = "bc5d4fb879d040438f76b5bc3b52ac6a"
+
+# Secrets are NOT stored here. Set them with `npx wrangler secret put <NAME>`:
+#   OAUTH_CLIENT_SECRET   you choose a long random string; also entered in Google console
+#   AUTH_TOKEN            you choose a long random string; the fixed bearer Google stores
+#   AGENT_TOKEN           you choose a long random string; shared with the LAN agent
+#                         (reverse/agent_config.json)

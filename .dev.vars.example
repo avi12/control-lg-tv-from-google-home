@@ -1,0 +1,7 @@
+# Copy to .dev.vars for `wrangler dev` (git-ignored). Production uses `wrangler secret put`.
+LG_EMP_TOKEN="paste x-emp-token here"
+LG_USER_NO="paste x-user-no here"
+OAUTH_CLIENT_SECRET="invent-a-long-random-string"
+AUTH_TOKEN="invent-another-long-random-string"
+# Optional, only if you implement EMP refresh:
+# LG_REFRESH="lg-account-refresh-token"
