@@ -48,15 +48,15 @@ afterwards `on` wakes even an off TV via the cached MAC.
 
 ### B1. Deploy the Worker (Cloudflare, free)
 ```bash
-npm install
-npx wrangler login
-npx wrangler kv namespace create TV_KV          # paste the id into wrangler.toml
-npx wrangler secret put OAUTH_CLIENT_SECRET     # invent a long random string
-npx wrangler secret put AUTH_TOKEN              # invent another long random string
-npx wrangler secret put AGENT_TOKEN             # invent another; shared with the agent
-npx wrangler deploy                             # -> https://lg-tv-power.<you>.workers.dev
+bun install
+bunx wrangler login
+bunx wrangler kv namespace create TV_KV          # paste the id into wrangler.toml
+bunx wrangler secret put OAUTH_CLIENT_SECRET     # invent a long random string
+bunx wrangler secret put AUTH_TOKEN              # invent another long random string
+bunx wrangler secret put AGENT_TOKEN             # invent another; shared with the agent
+bunx wrangler deploy                             # -> https://lg-tv-power.<you>.workers.dev
 ```
-`npm test` → 20/20 offline (OAuth + SYNC/QUERY/EXECUTE + agent queue).
+`bun run test` → 20/20 offline (OAuth + SYNC/QUERY/EXECUTE + agent queue).
 
 ### B2. Run the LAN agent (on any always-on box on the TV's network)
 ```bash
@@ -77,7 +77,7 @@ Home app): new project → **Cloud-to-cloud** integration → device type **TV**
 
 ### B4. Link & voice-test
 Google Home app → **+ Add** → **Works with Google Home** → `[test] …` → auto-links and
-fires SYNC (your TVs appear). Then: "Hey Google, turn off TV Primary." `npx wrangler tail`
+fires SYNC (your TVs appear). Then: "Hey Google, turn off TV Primary." `bunx wrangler tail`
 to watch.
 
 ## Files

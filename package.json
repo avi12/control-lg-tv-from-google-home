@@ -12,5 +12,11 @@
   },
   "devDependencies": {
     "wrangler": "^3.90.0"
-  }
+  },
+  "packageManager": "bun@1.4.5",
+  "trustedDependencies": [
+    "esbuild",
+    "sharp",
+    "workerd"
+  ]
 }

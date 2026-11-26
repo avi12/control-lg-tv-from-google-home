@@ -133,7 +133,7 @@ Same Cloud-to-cloud shape as `ac-fix`, with a LAN agent because a Worker can't r
   Fast state reads (port-probe before the slow TLS handshake, so an off TV reports instantly).
 
 ### Verified
-- `npm test` → **20/20** (OAuth, SYNC/QUERY/EXECUTE, agent queue, optimistic state).
+- `bun run test` → **20/20** (OAuth, SYNC/QUERY/EXECUTE, agent queue, optimistic state).
 - Live end-to-end against a local mock Worker: agent registered both TVs, the mock queued an
   `ON` for TV Primary, the agent **polled it, fired the WoL packet, and reported state back**.
 
